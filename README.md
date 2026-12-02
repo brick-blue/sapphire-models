@@ -26,4 +26,5 @@ A release has no folders, so the Core ML package's files are published with `/` 
   > Balhoff, J., Dahdul, W., Rubenstein, D., Lapp, H., Berger-Wolf, T., Chao, W.-L., Su, Y. *BioCLIP 2: Emergent
   > Properties from Scaling Hierarchical Contrastive Learning.* 2025.
 
-- **Species names, lineage and how often a species is seen** — from iNaturalist, <https://www.inaturalist.org>.
+- **Species names and lineage** — the iNaturalist Taxonomy, by iNaturalist contributors,
+  <https://www.inaturalist.org/taxa>; how often a species is seen is counted from iNaturalist's observations.
