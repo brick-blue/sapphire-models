@@ -10,7 +10,7 @@ Two things live here:
 ## catalog.json — the list of models
 
 ```json
-{ "kind": "sapphire-models", "format": 1, "sequence": 2,
+{ "kind": "sapphire-models", "format": 1, "sequence": 3,
   "models": [ … ],      what's offered: the best for each task, in the order shown
   "kept":   [ … ] }     no longer offered; still known to those who have it downloaded
 ```

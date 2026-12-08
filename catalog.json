@@ -1,7 +1,7 @@
 {
   "kind": "sapphire-models",
   "format": 1,
-  "sequence": 2,
+  "sequence": 3,
   "models": [
     {
       "id": "qwen.qwen3.5-2b-4bit",
@@ -33,6 +33,84 @@
         "en": "Talks with you without the internet and describes photos",
         "ru": "Разговаривает с вами без интернета и описывает фото",
         "es": "Habla contigo sin internet y describe fotos"
+      }
+    },
+    {
+      "id": "qwen.qwen3.5-4b-4bit",
+      "engine": "mlx-chat",
+      "name": "Qwen3.5 4B",
+      "vendor": "Alibaba Qwen",
+      "kind": "languageModel",
+      "license": "Apache-2.0",
+      "tasks": [
+        "conversation",
+        "photoDescription",
+        "visualQuestions"
+      ],
+      "runtime": "mlx",
+      "status": "experimental",
+      "downloadBytes": 3070000000,
+      "residentBytes": 2500000000,
+      "residencyIDs": [
+        "qwen35-4b-chat"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "A bigger Qwen3.5 for talking on this iPhone: better at reasoning, tools and Russian than the 2B, but about 2.4 GB of memory while it talks and slower to answer. On a 6 GB iPhone it may be closed by iOS when other models are loaded. Download it to compare: the chat's menu switches between the two. It describes photos too. Fully offline.",
+        "ru": "Более крупная Qwen3.5 для разговора на этом iPhone: лучше 2B рассуждает, работает с инструментами и русским, но во время разговора занимает около 2,4 ГБ памяти и отвечает медленнее. На iPhone с 6 ГБ iOS может закрыть приложение, если загружены другие модели. Скачайте для сравнения — меню чата переключает между двумя. Тоже описывает фото. Полностью офлайн.",
+        "es": "Un Qwen3.5 más grande para hablar en este iPhone: razona mejor, usa mejor las herramientas y el ruso que el de 2B, pero ocupa unos 2,4 GB de memoria mientras habla y responde más despacio. En un iPhone de 6 GB, iOS puede cerrarlo si hay otros modelos cargados. Descárgalo para comparar: el menú del chat cambia entre los dos. También describe fotos. Totalmente sin conexión."
+      },
+      "benefit": {
+        "en": "Talks with you without the internet and describes photos",
+        "ru": "Разговаривает с вами без интернета и описывает фото",
+        "es": "Habla contigo sin internet y describe fotos"
+      }
+    },
+    {
+      "id": "prism.ternary-bonsai-8b-2bit",
+      "engine": "mlx-chat",
+      "name": "Ternary Bonsai 8B",
+      "vendor": "PrismML",
+      "kind": "languageModel",
+      "license": "Apache-2.0",
+      "tasks": [
+        "conversation"
+      ],
+      "runtime": "mlx",
+      "status": "experimental",
+      "downloadBytes": 2320000000,
+      "residentBytes": 2700000000,
+      "residencyIDs": [
+        "bonsai-8b-chat"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "An 8B model squeezed into 2.3 GB, for talking on this iPhone: to try against Qwen3.5 4B. About 2.7 GB of memory while it talks; text only (photos are described by another model).",
+        "ru": "Модель на 8 млрд параметров, сжатая до 2,3 ГБ, для разговора на этом iPhone: чтобы сравнить с Qwen3.5 4B. Около 2,7 ГБ памяти во время разговора; только текст (фото описывает другая модель).",
+        "es": "Un modelo de 8B comprimido a 2,3 GB, para hablar en este iPhone: para probarlo frente a Qwen3.5 4B. Unos 2,7 GB de memoria mientras habla; solo texto (las fotos las describe otro modelo)."
+      }
+    },
+    {
+      "id": "google.gemma-4-e2b-it-litertlm",
+      "engine": "litert-chat",
+      "name": "Gemma 4 E2B",
+      "vendor": "Google",
+      "kind": "languageModel",
+      "license": "Apache-2.0",
+      "tasks": [
+        "conversation",
+        "visualQuestions"
+      ],
+      "runtime": "liteRT",
+      "status": "experimental",
+      "downloadBytes": 2588147712,
+      "residentBytes": 1300000000,
+      "residencyIDs": [
+        "gemma4-e2b-litert"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "Google's Gemma 4 for talking on this iPhone, on Google's own on-device engine (LiteRT-LM): good Russian, its own tool use, light on memory (about 1.2 GB while it talks). Download it to compare with Qwen: the chat's menu switches between them. Fully offline."
       }
     },
     {
@@ -456,84 +534,6 @@
     }
   ],
   "kept": [
-    {
-      "id": "qwen.qwen3.5-4b-4bit",
-      "engine": "mlx-chat",
-      "name": "Qwen3.5 4B",
-      "vendor": "Alibaba Qwen",
-      "kind": "languageModel",
-      "license": "Apache-2.0",
-      "tasks": [
-        "conversation",
-        "photoDescription",
-        "visualQuestions"
-      ],
-      "runtime": "mlx",
-      "status": "experimental",
-      "downloadBytes": 3070000000,
-      "residentBytes": 2500000000,
-      "residencyIDs": [
-        "qwen35-4b-chat"
-      ],
-      "languages": [],
-      "summary": {
-        "en": "A bigger Qwen3.5 for talking on this iPhone: better at reasoning, tools and Russian than the 2B, but about 2.4 GB of memory while it talks and slower to answer. On a 6 GB iPhone it may be closed by iOS when other models are loaded. Download it to compare: the chat's menu switches between the two. It describes photos too. Fully offline.",
-        "ru": "Более крупная Qwen3.5 для разговора на этом iPhone: лучше 2B рассуждает, работает с инструментами и русским, но во время разговора занимает около 2,4 ГБ памяти и отвечает медленнее. На iPhone с 6 ГБ iOS может закрыть приложение, если загружены другие модели. Скачайте для сравнения — меню чата переключает между двумя. Тоже описывает фото. Полностью офлайн.",
-        "es": "Un Qwen3.5 más grande para hablar en este iPhone: razona mejor, usa mejor las herramientas y el ruso que el de 2B, pero ocupa unos 2,4 GB de memoria mientras habla y responde más despacio. En un iPhone de 6 GB, iOS puede cerrarlo si hay otros modelos cargados. Descárgalo para comparar: el menú del chat cambia entre los dos. También describe fotos. Totalmente sin conexión."
-      },
-      "benefit": {
-        "en": "Talks with you without the internet and describes photos",
-        "ru": "Разговаривает с вами без интернета и описывает фото",
-        "es": "Habla contigo sin internet y describe fotos"
-      }
-    },
-    {
-      "id": "prism.ternary-bonsai-8b-2bit",
-      "engine": "mlx-chat",
-      "name": "Ternary Bonsai 8B",
-      "vendor": "PrismML",
-      "kind": "languageModel",
-      "license": "Apache-2.0",
-      "tasks": [
-        "conversation"
-      ],
-      "runtime": "mlx",
-      "status": "experimental",
-      "downloadBytes": 2320000000,
-      "residentBytes": 2700000000,
-      "residencyIDs": [
-        "bonsai-8b-chat"
-      ],
-      "languages": [],
-      "summary": {
-        "en": "An 8B model squeezed into 2.3 GB, for talking on this iPhone: to try against Qwen3.5 4B. About 2.7 GB of memory while it talks; text only (photos are described by another model).",
-        "ru": "Модель на 8 млрд параметров, сжатая до 2,3 ГБ, для разговора на этом iPhone: чтобы сравнить с Qwen3.5 4B. Около 2,7 ГБ памяти во время разговора; только текст (фото описывает другая модель).",
-        "es": "Un modelo de 8B comprimido a 2,3 GB, para hablar en este iPhone: para probarlo frente a Qwen3.5 4B. Unos 2,7 GB de memoria mientras habla; solo texto (las fotos las describe otro modelo)."
-      }
-    },
-    {
-      "id": "google.gemma-4-e2b-it-litertlm",
-      "engine": "litert-chat",
-      "name": "Gemma 4 E2B",
-      "vendor": "Google",
-      "kind": "languageModel",
-      "license": "Apache-2.0",
-      "tasks": [
-        "conversation",
-        "visualQuestions"
-      ],
-      "runtime": "liteRT",
-      "status": "experimental",
-      "downloadBytes": 2588147712,
-      "residentBytes": 1300000000,
-      "residencyIDs": [
-        "gemma4-e2b-litert"
-      ],
-      "languages": [],
-      "summary": {
-        "en": "Google's Gemma 4 for talking on this iPhone, on Google's own on-device engine (LiteRT-LM): good Russian, its own tool use, light on memory (about 1.2 GB while it talks). Download it to compare with Qwen: the chat's menu switches between them. Fully offline."
-      }
-    },
     {
       "id": "salute.gigaam-v3-rnnt-punct",
       "engine": "gigaam-rnnt",
