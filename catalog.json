@@ -1,0 +1,592 @@
+{
+  "kind": "sapphire-models",
+  "format": 1,
+  "sequence": 2,
+  "models": [
+    {
+      "id": "qwen.qwen3.5-2b-4bit",
+      "engine": "mlx-chat",
+      "name": "Qwen3.5 2B",
+      "vendor": "Alibaba Qwen",
+      "kind": "languageModel",
+      "license": "Apache-2.0",
+      "tasks": [
+        "conversation",
+        "photoDescription",
+        "visualQuestions"
+      ],
+      "runtime": "mlx",
+      "status": "recommended",
+      "downloadBytes": 1750000000,
+      "residentBytes": 1700000000,
+      "residencyIDs": [
+        "qwen35-2b-chat",
+        "qwen35-2b-vision"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "Talk with Sapphire without the cloud: the whole conversation — remembering it, finding notes and photos, creating tasks and events — on this iPhone. It also looks at your photos and describes them, so they're found by what happens on them. Fast and light (about 1.7 GB of memory). Fully offline.",
+        "ru": "Разговор с Сапфиром без облака: память разговора, поиск заметок и фото, задачи и события — всё на этом iPhone. Ещё смотрит на ваши фото и описывает их, чтобы их можно было найти по происходящему. Быстрая и лёгкая (около 1,7 ГБ памяти). Полностью офлайн.",
+        "es": "Habla con Sapphire sin la nube: toda la conversación (recordarla, buscar notas y fotos, crear tareas y eventos) en este iPhone. También mira tus fotos y las describe, para que se encuentren por lo que ocurre en ellas. Rápida y ligera (unos 1,7 GB de memoria). Totalmente sin conexión."
+      },
+      "benefit": {
+        "en": "Talks with you without the internet and describes photos",
+        "ru": "Разговаривает с вами без интернета и описывает фото",
+        "es": "Habla contigo sin internet y describe fotos"
+      }
+    },
+    {
+      "id": "google.embeddinggemma-2.text",
+      "engine": "embeddinggemma",
+      "name": "EmbeddingGemma 2",
+      "vendor": "Google",
+      "kind": "embedding",
+      "license": "Apache-2.0",
+      "tasks": [
+        "textSearch"
+      ],
+      "runtime": "coreML",
+      "status": "recommended",
+      "downloadBytes": 535000000,
+      "residentBytes": 600000000,
+      "residencyIDs": [
+        "embeddinggemma-text"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "Understands the meaning of your notes, transcripts and Inbox, so search finds things even when the words differ. Multilingual, fully offline.",
+        "ru": "Понимает смысл заметок, расшифровок и входящих — поиск находит нужное, даже если слова не совпадают. Многоязычная, полностью офлайн.",
+        "es": "Entiende el significado de tus notas, transcripciones y Bandeja de entrada, así que la búsqueda encuentra cosas aunque las palabras sean distintas. Multilingüe, totalmente sin conexión."
+      }
+    },
+    {
+      "id": "google.embeddinggemma-2.vision",
+      "engine": "embeddinggemma",
+      "name": "EmbeddingGemma 2 · Vision",
+      "vendor": "Google",
+      "kind": "embedding",
+      "license": "Apache-2.0",
+      "tasks": [
+        "imageSearch"
+      ],
+      "runtime": "coreML",
+      "status": "recommended",
+      "downloadBytes": 300000000,
+      "residentBytes": 300000000,
+      "residencyIDs": [
+        "embeddinggemma-vision"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "Lets search see inside images: describe a photo in your own words and find it in Inbox or your Photos library. Requires EmbeddingGemma 2.",
+        "ru": "Поиск начинает «видеть» изображения: опишите фото своими словами и найдите его во входящих или в медиатеке. Требует EmbeddingGemma 2.",
+        "es": "Permite que la búsqueda vea dentro de las imágenes: describe una foto con tus palabras y encuéntrala en la bandeja de entrada o en tu fototeca. Requiere EmbeddingGemma 2."
+      }
+    },
+    {
+      "id": "salute.gigaam-v4-rnnt-punct",
+      "engine": "gigaam-rnnt",
+      "name": "GigaAM v4",
+      "vendor": "Sber",
+      "kind": "speechToText",
+      "license": "MIT",
+      "tasks": [
+        "speechRussian"
+      ],
+      "runtime": "onnx",
+      "status": "recommended",
+      "downloadBytes": 247000000,
+      "residentBytes": 320000000,
+      "residencyIDs": [
+        "gigaam-v4"
+      ],
+      "languages": [
+        "ru"
+      ],
+      "summary": {
+        "en": "Russian speech recognition with punctuation, the most accurate here: about a fifth fewer mistakes than GigaAM v3, and it writes English words said in Russian speech as they are. Used instead of v3 once downloaded. Fully offline.",
+        "ru": "Распознавание русской речи с пунктуацией, самое точное здесь: примерно на пятую часть меньше ошибок, чем у GigaAM v3, а английские слова в русской речи пишет как есть. После загрузки используется вместо v3. Полностью офлайн.",
+        "es": "Reconocimiento de voz en ruso con puntuación, el más preciso aquí: alrededor de una quinta parte menos de errores que GigaAM v3, y escribe tal cual las palabras inglesas dichas en ruso. Se usa en lugar de v3 una vez descargado. Totalmente sin conexión."
+      },
+      "folder": "gigaam-v4",
+      "source": {
+        "kind": "huggingface",
+        "repository": "csukuangfj/sherpa-onnx-nemo-transducer-punct-giga-am-v4-ru-en-2026-11-28",
+        "revision": "963201ca6ea635f0c37efa8b1d1ab62f9b47cdb1"
+      },
+      "files": [
+        {
+          "path": "encoder.int8.onnx",
+          "sha256": "fb46dc31e87e4984dae9a2505dceb2cb9bf7b45dc12992dd09425dc0a773ce9d",
+          "size": 240077125
+        },
+        {
+          "path": "decoder.onnx",
+          "sha256": "af4b2b18119edd8886f7f1707e425fdf6d33b04fecee10694946c097b75073d2",
+          "size": 4600143
+        },
+        {
+          "path": "joiner.onnx",
+          "sha256": "5dd00da87105cefba92ee239a04d6e1fdb8b22c3e8240223aa435da732828aee",
+          "size": 2712927
+        },
+        {
+          "path": "tokens.txt",
+          "sha256": "4af4f59269ff664ea6a55838b12fa0cb5e07bd5e019202b4d38b3fbc9275e923",
+          "size": 9982
+        }
+      ],
+      "replaces": [
+        "salute.gigaam-v3-rnnt-punct"
+      ]
+    },
+    {
+      "id": "nvidia.parakeet-tdt-0.6b-v3",
+      "engine": "parakeet-fluidaudio",
+      "name": "Parakeet TDT 0.6B v3",
+      "vendor": "NVIDIA",
+      "kind": "speechToText",
+      "license": "CC-BY-4.0",
+      "tasks": [
+        "speechOtherLanguages",
+        "speechRussian"
+      ],
+      "runtime": "coreML",
+      "status": "recommended",
+      "downloadBytes": 480000000,
+      "residentBytes": 480000000,
+      "residencyIDs": [
+        "parakeet"
+      ],
+      "languages": [
+        "bg",
+        "hr",
+        "cs",
+        "da",
+        "nl",
+        "en",
+        "et",
+        "fi",
+        "fr",
+        "de",
+        "el",
+        "hu",
+        "it",
+        "lv",
+        "lt",
+        "mt",
+        "pl",
+        "pt",
+        "ro",
+        "sk",
+        "sl",
+        "es",
+        "sv",
+        "ru",
+        "uk"
+      ],
+      "summary": {
+        "en": "Fast, accurate speech recognition for 25 European languages, including Russian and Ukrainian. Runs fully offline on the Neural Engine.",
+        "ru": "Быстрое и точное распознавание речи на 25 европейских языках, включая русский и украинский. Работает полностью офлайн на Neural Engine.",
+        "es": "Reconocimiento de voz rápido y preciso para 25 idiomas europeos, incluidos el ruso y el ucraniano. Funciona totalmente sin conexión en el Neural Engine."
+      }
+    },
+    {
+      "id": "supertone.supertonic-3",
+      "engine": "supertonic",
+      "name": "Supertonic 3",
+      "vendor": "Supertone",
+      "kind": "textToSpeech",
+      "license": "OpenRAIL",
+      "tasks": [
+        "voice"
+      ],
+      "runtime": "onnx",
+      "status": "recommended",
+      "downloadBytes": 401000000,
+      "residentBytes": 500000000,
+      "residencyIDs": [
+        "supertonic"
+      ],
+      "languages": [
+        "ru",
+        "en"
+      ],
+      "summary": {
+        "en": "A natural voice for the assistant's replies in Russian and English, instead of the system voice. Fully offline.",
+        "ru": "Естественный голос для ответов ассистента на русском и английском вместо системного. Полностью офлайн.",
+        "es": "Una voz natural para las respuestas del asistente en ruso e inglés, en lugar de la del sistema. Totalmente sin conexión."
+      }
+    },
+    {
+      "id": "region23.tiny-vanya",
+      "engine": "tiny-vanya",
+      "name": "Tiny Vanya",
+      "vendor": "region23",
+      "kind": "textToSpeech",
+      "license": "OpenRAIL",
+      "tasks": [
+        "voice"
+      ],
+      "runtime": "coreML",
+      "status": "recommended",
+      "downloadBytes": 205000000,
+      "residentBytes": 250000000,
+      "residencyIDs": [
+        "tiny-vanya"
+      ],
+      "languages": [
+        "ru"
+      ],
+      "summary": {
+        "en": "A small Russian voice for the assistant's replies, a woman's and a man's. Fully offline.",
+        "ru": "Небольшой русский голос для ответов ассистента, женский и мужской. Полностью офлайн.",
+        "es": "Una pequeña voz rusa para las respuestas del asistente, femenina y masculina. Totalmente sin conexión."
+      }
+    },
+    {
+      "id": "n4ze3m.tiny-voca",
+      "engine": "tiny-voca",
+      "name": "tiny-voca",
+      "vendor": "n4ze3m",
+      "kind": "textToSpeech",
+      "license": "Apache-2.0",
+      "tasks": [
+        "voice"
+      ],
+      "runtime": "onnx",
+      "status": "recommended",
+      "downloadBytes": 27000000,
+      "residentBytes": 60000000,
+      "residencyIDs": [
+        "tiny-voca"
+      ],
+      "languages": [
+        "en"
+      ],
+      "summary": {
+        "en": "A very small English voice for the assistant's replies, a woman's and a man's. Fully offline.",
+        "ru": "Очень маленький английский голос для ответов ассистента, женский и мужской. Полностью офлайн.",
+        "es": "Una voz inglesa muy pequeña para las respuestas del asistente, femenina y masculina. Totalmente sin conexión."
+      }
+    },
+    {
+      "id": "ruaccent.turbo3.1-coreml",
+      "engine": "ruaccent",
+      "name": "RUAccent",
+      "vendor": "Den4ikAI · Core ML port",
+      "kind": "textToSpeech",
+      "license": "MIT",
+      "tasks": [
+        "stress"
+      ],
+      "runtime": "coreML",
+      "status": "recommended",
+      "downloadBytes": 156000000,
+      "residentBytes": 180000000,
+      "residencyIDs": [
+        "ruaccent"
+      ],
+      "languages": [
+        "ru"
+      ],
+      "summary": {
+        "en": "Correct stress and ё in the assistant's Russian speech. Fully offline.",
+        "ru": "Правильные ударения и «ё» в русской речи ассистента. Полностью офлайн.",
+        "es": "Corrige el acento y la «ё» en el habla rusa del asistente. Totalmente sin conexión."
+      }
+    },
+    {
+      "id": "pyannote.community-1-coreml",
+      "engine": "pyannote-fluidaudio",
+      "name": "pyannote Community-1",
+      "vendor": "pyannote · FluidAudio",
+      "kind": "speakerDiarization",
+      "license": "CC-BY-4.0",
+      "tasks": [
+        "speakers"
+      ],
+      "runtime": "coreML",
+      "status": "recommended",
+      "downloadBytes": 22000000,
+      "residentBytes": 120000000,
+      "residencyIDs": [
+        "diarizer"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "Finds who speaks when in a recording, to label a transcript by speaker. Runs on this iPhone.",
+        "ru": "Определяет, кто и когда говорит в записи, чтобы разметить расшифровку по говорящим. Работает на этом iPhone.",
+        "es": "Detecta quién habla y cuándo en una grabación, para etiquetar la transcripción por hablante. Funciona en este iPhone."
+      }
+    },
+    {
+      "id": "adaface.ir50-webface4m",
+      "engine": "adaface",
+      "name": "AdaFace IR-50",
+      "vendor": "Michigan State University",
+      "kind": "faceRecognition",
+      "license": "MIT",
+      "tasks": [
+        "faces"
+      ],
+      "runtime": "coreML",
+      "status": "recommended",
+      "downloadBytes": 81000000,
+      "residentBytes": 90000000,
+      "residencyIDs": [
+        "adaface"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "Recognizes people in your Photos library, so you can find every photo of someone. Face data stays encrypted on this device.",
+        "ru": "Узнаёт людей в медиатеке, чтобы найти все фото с человеком. Данные о лицах хранятся зашифрованными только на этом устройстве.",
+        "es": "Reconoce a las personas de tu fototeca para que puedas encontrar todas las fotos de alguien. Los datos faciales permanecen cifrados en este dispositivo."
+      }
+    },
+    {
+      "id": "imageomics.bioclip-2.species",
+      "engine": "bioclip",
+      "name": "BioCLIP 2 · Species",
+      "vendor": "Imageomics",
+      "kind": "embedding",
+      "license": "MIT",
+      "tasks": [
+        "species"
+      ],
+      "runtime": "coreML",
+      "status": "recommended",
+      "downloadBytes": 330000000,
+      "residentBytes": 330000000,
+      "residencyIDs": [
+        "bioclip-2"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "Tells a plant or a bird from a photo or the camera: Russia's birds and every plant wild or grown there, houseplants too. Fully offline."
+      },
+      "source": {
+        "kind": "github-release",
+        "repository": "brick-blue/sapphire-models",
+        "revision": "bioclip-2-v1"
+      }
+    },
+    {
+      "id": "google.mediapipe.gesture-recognizer",
+      "engine": "mediapipe",
+      "name": "MediaPipe Hands",
+      "vendor": "Google",
+      "kind": "bodyTracking",
+      "license": "Apache-2.0",
+      "tasks": [
+        "gestures"
+      ],
+      "runtime": "mediaPipe",
+      "status": "recommended",
+      "downloadBytes": 8373440,
+      "residentBytes": 60000000,
+      "residencyIDs": [
+        "mediapipe-gestures"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "Sees hands through the camera: their signs (a thumb up, an open palm, a fist), a pinch, swipes. Fully offline.",
+        "ru": "Видит руки через камеру: знаки (палец вверх, открытая ладонь, кулак), щипок, смахивания. Полностью офлайн.",
+        "es": "Ve las manos con la cámara: sus señas (pulgar arriba, palma abierta, puño), el pellizco, los deslizamientos. Totalmente sin conexión."
+      },
+      "benefit": {
+        "en": "Sees the signs and movements of your hands",
+        "ru": "Видит знаки и движения рук",
+        "es": "Ve las señas y los movimientos de tus manos"
+      }
+    },
+    {
+      "id": "google.mediapipe.pose-landmarker",
+      "engine": "mediapipe",
+      "name": "MediaPipe Pose",
+      "vendor": "Google",
+      "kind": "bodyTracking",
+      "license": "Apache-2.0",
+      "tasks": [
+        "gestures"
+      ],
+      "runtime": "mediaPipe",
+      "status": "alternative",
+      "downloadBytes": 9398198,
+      "residentBytes": 70000000,
+      "residencyIDs": [],
+      "languages": [],
+      "summary": {
+        "en": "Sees the body's pose through the camera: arms up, leaning, a squat, a jump, a nod. Fully offline.",
+        "ru": "Видит позу тела через камеру: руки вверх, наклон, присед, прыжок, кивок. Полностью офлайн.",
+        "es": "Ve la postura del cuerpo con la cámara: brazos arriba, inclinación, sentadilla, salto, asentir. Totalmente sin conexión."
+      },
+      "benefit": {
+        "en": "Sees the pose and movements of your body",
+        "ru": "Видит позу и движения тела",
+        "es": "Ve la postura y los movimientos de tu cuerpo"
+      }
+    },
+    {
+      "id": "google.mediapipe.holistic-landmarker",
+      "engine": "mediapipe",
+      "name": "MediaPipe Holistic",
+      "vendor": "Google",
+      "kind": "bodyTracking",
+      "license": "Apache-2.0",
+      "tasks": [
+        "gestures"
+      ],
+      "runtime": "mediaPipe",
+      "status": "experimental",
+      "downloadBytes": 13683609,
+      "residentBytes": 120000000,
+      "residencyIDs": [],
+      "languages": [],
+      "summary": {
+        "en": "Hands and the body at once, in one model. Heavier than the other two. Fully offline.",
+        "ru": "Руки и тело сразу, одной моделью. Тяжелее двух других. Полностью офлайн.",
+        "es": "Las manos y el cuerpo a la vez, en un solo modelo. Más pesado que los otros dos. Totalmente sin conexión."
+      },
+      "benefit": {
+        "en": "Sees your hands and body at once",
+        "ru": "Видит руки и тело одновременно",
+        "es": "Ve las manos y el cuerpo a la vez"
+      }
+    }
+  ],
+  "kept": [
+    {
+      "id": "qwen.qwen3.5-4b-4bit",
+      "engine": "mlx-chat",
+      "name": "Qwen3.5 4B",
+      "vendor": "Alibaba Qwen",
+      "kind": "languageModel",
+      "license": "Apache-2.0",
+      "tasks": [
+        "conversation",
+        "photoDescription",
+        "visualQuestions"
+      ],
+      "runtime": "mlx",
+      "status": "experimental",
+      "downloadBytes": 3070000000,
+      "residentBytes": 2500000000,
+      "residencyIDs": [
+        "qwen35-4b-chat"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "A bigger Qwen3.5 for talking on this iPhone: better at reasoning, tools and Russian than the 2B, but about 2.4 GB of memory while it talks and slower to answer. On a 6 GB iPhone it may be closed by iOS when other models are loaded. Download it to compare: the chat's menu switches between the two. It describes photos too. Fully offline.",
+        "ru": "Более крупная Qwen3.5 для разговора на этом iPhone: лучше 2B рассуждает, работает с инструментами и русским, но во время разговора занимает около 2,4 ГБ памяти и отвечает медленнее. На iPhone с 6 ГБ iOS может закрыть приложение, если загружены другие модели. Скачайте для сравнения — меню чата переключает между двумя. Тоже описывает фото. Полностью офлайн.",
+        "es": "Un Qwen3.5 más grande para hablar en este iPhone: razona mejor, usa mejor las herramientas y el ruso que el de 2B, pero ocupa unos 2,4 GB de memoria mientras habla y responde más despacio. En un iPhone de 6 GB, iOS puede cerrarlo si hay otros modelos cargados. Descárgalo para comparar: el menú del chat cambia entre los dos. También describe fotos. Totalmente sin conexión."
+      },
+      "benefit": {
+        "en": "Talks with you without the internet and describes photos",
+        "ru": "Разговаривает с вами без интернета и описывает фото",
+        "es": "Habla contigo sin internet y describe fotos"
+      }
+    },
+    {
+      "id": "prism.ternary-bonsai-8b-2bit",
+      "engine": "mlx-chat",
+      "name": "Ternary Bonsai 8B",
+      "vendor": "PrismML",
+      "kind": "languageModel",
+      "license": "Apache-2.0",
+      "tasks": [
+        "conversation"
+      ],
+      "runtime": "mlx",
+      "status": "experimental",
+      "downloadBytes": 2320000000,
+      "residentBytes": 2700000000,
+      "residencyIDs": [
+        "bonsai-8b-chat"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "An 8B model squeezed into 2.3 GB, for talking on this iPhone: to try against Qwen3.5 4B. About 2.7 GB of memory while it talks; text only (photos are described by another model).",
+        "ru": "Модель на 8 млрд параметров, сжатая до 2,3 ГБ, для разговора на этом iPhone: чтобы сравнить с Qwen3.5 4B. Около 2,7 ГБ памяти во время разговора; только текст (фото описывает другая модель).",
+        "es": "Un modelo de 8B comprimido a 2,3 GB, para hablar en este iPhone: para probarlo frente a Qwen3.5 4B. Unos 2,7 GB de memoria mientras habla; solo texto (las fotos las describe otro modelo)."
+      }
+    },
+    {
+      "id": "google.gemma-4-e2b-it-litertlm",
+      "engine": "litert-chat",
+      "name": "Gemma 4 E2B",
+      "vendor": "Google",
+      "kind": "languageModel",
+      "license": "Apache-2.0",
+      "tasks": [
+        "conversation",
+        "visualQuestions"
+      ],
+      "runtime": "liteRT",
+      "status": "experimental",
+      "downloadBytes": 2588147712,
+      "residentBytes": 1300000000,
+      "residencyIDs": [
+        "gemma4-e2b-litert"
+      ],
+      "languages": [],
+      "summary": {
+        "en": "Google's Gemma 4 for talking on this iPhone, on Google's own on-device engine (LiteRT-LM): good Russian, its own tool use, light on memory (about 1.2 GB while it talks). Download it to compare with Qwen: the chat's menu switches between them. Fully offline."
+      }
+    },
+    {
+      "id": "salute.gigaam-v3-rnnt-punct",
+      "engine": "gigaam-rnnt",
+      "name": "GigaAM v3",
+      "vendor": "Sber",
+      "kind": "speechToText",
+      "license": "MIT",
+      "tasks": [
+        "speechRussian"
+      ],
+      "runtime": "onnx",
+      "status": "recommended",
+      "downloadBytes": 232000000,
+      "residentBytes": 300000000,
+      "residencyIDs": [
+        "gigaam"
+      ],
+      "languages": [
+        "ru"
+      ],
+      "summary": {
+        "en": "Russian speech recognition with punctuation, more accurate than Parakeet for Russian. Used by the voice assistant when the recognition language is Russian. Fully offline.",
+        "ru": "Распознавание русской речи с пунктуацией, точнее Parakeet для русского. Используется голосовым ассистентом, когда язык распознавания — русский. Полностью офлайн.",
+        "es": "Reconocimiento de voz en ruso con puntuación, más preciso que Parakeet para el ruso. Lo usa el asistente de voz cuando el idioma de reconocimiento es el ruso. Totalmente sin conexión."
+      },
+      "folder": "gigaam-v3",
+      "source": {
+        "kind": "huggingface",
+        "repository": "csukuangfj/sherpa-onnx-nemo-transducer-punct-giga-am-v3-russian-2025-12-16",
+        "revision": "a6039be7cee829a9044a69ac0ebaf1c191217c97"
+      },
+      "files": [
+        {
+          "path": "encoder.int8.onnx",
+          "sha256": "369f35a71bf288d3b8e0391fabd8dba5f2314088d440bca474056b7b4b6e66bf",
+          "size": 224570820
+        },
+        {
+          "path": "decoder.onnx",
+          "sha256": "38fc7475443ea2a26f63211ca350f73ac50fff824ab7a3876ee2bd610c53bbc4",
+          "size": 4600132
+        },
+        {
+          "path": "joiner.onnx",
+          "sha256": "602ff7017a93311aad34df1437c8d7f49911353c13d6eae7a6ee7b041339465c",
+          "size": 2712896
+        },
+        {
+          "path": "tokens.txt",
+          "sha256": "39abae20e692998290c574e606f11a9edef2902a1995463fcff63d1490cf22b7",
+          "size": 13354
+        }
+      ]
+    }
+  ]
+}
